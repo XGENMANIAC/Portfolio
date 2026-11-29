@@ -902,7 +902,7 @@ h2.section-title {
 
 /* Feature Schematic Art Board */
 .feature-art {
-  background: var(--ink);
+  background: #161a18;
   color: #f4f1ea !important;
   padding: 40px;
   display: flex;
@@ -1162,8 +1162,8 @@ h2.section-title {
 }
 
 .terminal-card {
-  background: var(--ink);
-  color: var(--paper);
+  background: #161a18;
+  color: #f4f1ea;
   border: 1px solid var(--line-strong);
   padding: 24px;
   font-family: "IBM Plex Mono", monospace;
